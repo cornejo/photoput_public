@@ -1,69 +1,148 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PhotoPut — Privacy Policy</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PhotoPut — Privacy Policy</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 2rem 1.5rem 4rem;
+      color: #1a1a1a;
+      line-height: 1.7;
+    }
+    h1 { font-size: 1.8rem; margin-bottom: 0.25rem; }
+    h2 { font-size: 1.15rem; margin-top: 2rem; margin-bottom: 0.5rem; border-bottom: 1px solid #e0e0e0; padding-bottom: 0.25rem; }
+    p, li { margin: 0.5rem 0; }
+    ul { padding-left: 1.5rem; }
+    .meta { color: #666; font-size: 0.9rem; margin-bottom: 2rem; }
+    a { color: #0066cc; }
+    .highlight { background: #f5f5f5; border-left: 3px solid #ccc; padding: 0.75rem 1rem; border-radius: 0 4px 4px 0; margin: 1rem 0; }
+  </style>
 </head>
 <body>
-    <h1>PhotoPut — Privacy Policy</h1>
 
-    <p><strong>App:</strong> PhotoPut &middot; <strong>Last updated:</strong> 15 June 2026</p>
+<h1>Privacy Policy</h1>
+<p class="meta">App: <strong>PhotoPut</strong> &nbsp;&middot;&nbsp; Last updated: 15 June 2026</p>
 
-    <p><strong>Short version:</strong> PhotoPut does not collect, store, or share any personal data on any server we operate. Photos, videos, and credentials stay on your device until you explicitly upload them to your own Google Drive.</p>
+<div class="highlight">
+  <strong>Short version:</strong> PhotoPut does not collect, store, or share any personal data on any server
+  we operate. Photos, videos, and credentials stay on your device. The only external communication is the
+  requests your device makes directly to Google Drive on your behalf.
+</div>
 
-    <h2>1. What PhotoPut does</h2>
-    <p>PhotoPut lets you capture photos and videos and upload them directly to a Google Drive folder you choose. You create named roles (destinations), sign in with your Google account, and the app handles the upload on your behalf.</p>
+<h2>1. What PhotoPut does</h2>
+<p>
+  PhotoPut lets you capture photos and videos and upload them directly to a
+  <a href="https://drive.google.com">Google Drive</a> folder you choose. You create named roles
+  (destinations), sign in with your Google account, and the app handles the upload on your behalf.
+</p>
 
-    <h2>2. Data stored on your device</h2>
-    <ul>
-        <li><strong>Google OAuth tokens</strong> — stored locally to authenticate with Google Drive without requiring you to sign in each time.</li>
-        <li><strong>Google account email</strong> — displayed in the app so you know which account is connected to each role.</li>
-        <li><strong>Role configurations</strong> — names, icons, colours, folder paths, and preferences you set up.</li>
-        <li><strong>Tile images</strong> — optional background images you select or photograph for role tiles, stored in the app's private directory.</li>
-        <li><strong>Upload queue</strong> — metadata about pending uploads (file paths, timestamps, status). The actual photos and videos are stored in standard device storage until upload completes.</li>
-        <li><strong>App settings</strong> — theme, display preferences, and donation reminder state.</li>
-    </ul>
+<h2>2. Data stored on your device</h2>
+<p>The app stores the following data <strong>locally on your device only</strong>:</p>
+<ul>
+  <li>
+    <strong>Google OAuth tokens</strong> — stored locally to authenticate with Google Drive without
+    requiring you to sign in each time. Tokens are never transmitted anywhere other than Google's
+    OAuth and Drive APIs.
+  </li>
+  <li>
+    <strong>Google account email</strong> — displayed in the app so you know which account is connected
+    to each role. Not transmitted to any server we operate.
+  </li>
+  <li>
+    <strong>Role configurations</strong> — names, icons, colours, folder paths, and preferences you set up.
+    Stored in local app storage.
+  </li>
+  <li>
+    <strong>Tile images</strong> — optional background images you select or photograph for role tiles,
+    stored in the app's private directory.
+  </li>
+  <li>
+    <strong>Upload queue</strong> — metadata about pending uploads (file paths, timestamps, status).
+    The actual photos and videos are stored in standard device storage until upload completes.
+  </li>
+  <li>
+    <strong>App settings</strong> — theme, display preferences, and donation reminder state. Stored in
+    standard app preferences. Not sensitive.
+  </li>
+</ul>
 
-    <h2>3. Network requests</h2>
-    <p>The app makes HTTPS requests to Google's OAuth and Drive APIs on your behalf. These requests use your credentials to authenticate and upload files to your own Google Drive account. No data is sent to any server we operate.</p>
+<h2>3. Network requests</h2>
+<p>
+  The app makes HTTPS requests to Google's OAuth and Drive APIs on your behalf. These requests include
+  your OAuth credentials, exactly as if you were calling the API yourself. No other servers are contacted
+  by this app.
+</p>
+<p>
+  Google's own privacy policy governs how they handle your data:
+  <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.
+</p>
 
-    <h2>4. Data we do not collect</h2>
-    <p>We do not collect analytics, crash reports, advertising identifiers, device identifiers, location data, or usage statistics. There is no tracking of any kind. We have no server and receive no data from your use of the app.</p>
+<h2>4. Data we do not collect</h2>
+<ul>
+  <li>No analytics or usage tracking</li>
+  <li>No crash reporting services</li>
+  <li>No advertising identifiers</li>
+  <li>No device identifiers</li>
+  <li>No location data</li>
+</ul>
+<p>
+  There is no backend server associated with PhotoPut. No data ever leaves your device except
+  the API requests described in Section 3 and the files you explicitly upload to your own Google Drive.
+</p>
 
-    <h2>5. Third-party services</h2>
-    <p>PhotoPut interacts with <strong>Google Drive</strong> using Google's official APIs. Your use of Google Drive is subject to <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>. PhotoPut requests only the minimum scope needed: access to files it creates in your Drive (<code>drive.file</code>).</p>
+<h2>5. Photos and videos</h2>
+<p>
+  Photos and videos you capture are stored on your device and uploaded only to the Google Drive folder
+  you configure. Local files are deleted only after a successful upload (or at your request). PhotoPut
+  does not access, read, or upload any photos or videos other than those you capture within the app or
+  select as tile background images.
+</p>
 
-    <h2>6. Photos and videos</h2>
-    <p>Photos and videos you capture are stored on your device and uploaded only to the Google Drive folder you configure. Local files are deleted only after a successful upload (or at your request). PhotoPut does not access, read, or upload any photos or videos other than those you capture within the app.</p>
+<h2>6. Permissions explained</h2>
+<p><strong>Android:</strong></p>
+<ul>
+  <li><strong>CAMERA</strong> — required to capture photos and videos.</li>
+  <li><strong>RECORD_AUDIO</strong> — required to record audio with video capture.</li>
+  <li><strong>INTERNET</strong> — required to communicate with Google Drive.</li>
+  <li><strong>POST_NOTIFICATIONS</strong> — required on Android 13+ to display upload progress and status notifications.</li>
+  <li><strong>FOREGROUND_SERVICE</strong> — keeps the OAuth sign-in flow alive while the browser is open.</li>
+  <li><strong>RECEIVE_BOOT_COMPLETED</strong> — allows pending uploads to resume automatically after a device restart.</li>
+  <li><strong>READ_MEDIA_IMAGES / READ_EXTERNAL_STORAGE</strong> — required to select existing images for role tile backgrounds.</li>
+</ul>
+<p><strong>iOS:</strong></p>
+<ul>
+  <li><strong>Camera</strong> — required to capture photos and videos.</li>
+  <li><strong>Microphone</strong> — required to record audio with video capture.</li>
+  <li><strong>Photo Library</strong> — required to select existing images for role tile backgrounds.</li>
+</ul>
 
-    <h2>7. Permissions explained</h2>
+<h2>7. Google API Services disclosure</h2>
+<p>
+  PhotoPut requests only the minimum OAuth scope needed: <code>drive.file</code>, which limits access
+  to files and folders that the app itself creates in your Google Drive. PhotoPut cannot see, read, or
+  modify any other files in your Drive.
+</p>
 
-    <h3>Android</h3>
-    <ul>
-        <li><strong>CAMERA</strong> — to capture photos and videos.</li>
-        <li><strong>RECORD_AUDIO</strong> — to record audio with video capture.</li>
-        <li><strong>INTERNET</strong> — to communicate with Google Drive.</li>
-        <li><strong>POST_NOTIFICATIONS</strong> — to show upload progress and status.</li>
-        <li><strong>FOREGROUND_SERVICE</strong> — to keep the OAuth sign-in flow alive while the browser is open.</li>
-        <li><strong>RECEIVE_BOOT_COMPLETED</strong> — to resume pending uploads after device restart.</li>
-        <li><strong>READ_MEDIA_IMAGES / READ_EXTERNAL_STORAGE</strong> — to select existing images for role tile backgrounds.</li>
-    </ul>
+<h2>8. Children's privacy</h2>
+<p>
+  PhotoPut is not directed at children under 13 and does not knowingly collect any information from them.
+</p>
 
-    <h3>iOS</h3>
-    <ul>
-        <li><strong>Camera</strong> — to capture photos and videos.</li>
-        <li><strong>Microphone</strong> — to record audio with video capture.</li>
-        <li><strong>Photo Library</strong> — to select existing images for role tile backgrounds.</li>
-    </ul>
+<h2>9. Changes to this policy</h2>
+<p>
+  If the privacy practices of the app change materially, this page will be updated with a new date at
+  the top. Continuing to use the app after a change constitutes acceptance of the updated policy.
+</p>
 
-    <h2>8. Children's privacy</h2>
-    <p>This app is not directed at children under 13. We do not knowingly collect any information from children.</p>
+<h2>10. Contact</h2>
+<p>
+  Questions about this privacy policy can be sent to
+  <a href="mailto:photoput@rdacted.com">photoput@rdacted.com</a>.
+</p>
 
-    <h2>9. Changes to this policy</h2>
-    <p>If we make material changes to this policy, the updated version will be published here with a revised date.</p>
-
-    <h2>10. Contact</h2>
-    <p>If you have questions about this privacy policy, contact: <a href="mailto:photoput@rdacted.com">photoput@rdacted.com</a></p>
 </body>
 </html>
